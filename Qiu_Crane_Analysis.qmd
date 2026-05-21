@@ -1,0 +1,393 @@
+---
+title: "The Effect of Conservation Efforts on the Migratory Routes of Black-necked Cranes (*Grus nigricollis*)"
+author: "Biana Qiu"
+date: "2026-05-06"
+format: 
+  html:
+    toc: true
+    toc-depth: 3
+    self-contained: true
+    css: BQ_crane.css
+    code-fold: true
+    code-summary: "Open Code"
+    code-tools: true
+execute: 
+  echo: true
+  warning: false
+  message: false
+number-sections: true
+---
+
+![](images/crane_mountain.jpeg){width="\"4"}Figure 1. Black-necked Crane with the Himalayas as background in Shigatse, Tibet Autonomous Region, China. Photo by zhongyankui in August 2024. Accessed at https://www.inaturalist.org/observations/236120170
+
+## Ecological Dynamic
+
+Conservation and restoration efforts can protect an ecosystem's biodiversity and restore populations of threatened species. For long-distance migratory birds such as Black-necked Cranes, the chosen path and distance of migratory routes can be an indicator of the success of conservation efforts.
+
+-   **Research Question**: How have migratory patterns of black-necked cranes changed over years following continued conservation efforts?
+
+    -   Habitat conservation efforts as a driver and migratory paths and distance travelled from year to year as a response.
+
+When assessing ecological dynamics, it is important to take into account **different types of scales** in the research:
+
+-   Temporal Scale
+
+    -   Ostensible duration: The total time spent taking observation
+
+    -   Actual duration: The actual amount of time when observations were taken within each month, year, or other time measure within the study
+
+    -   Interval: The time between observations of the same study subject
+
+-   Spatial Scale
+
+    -   Extent: The total area of the study
+
+    -   Resolution: The area for each observation in the study
+
+-   Levels of ecological organization
+
+    -   (From narrowest to broadest) Metabolism/Physiology → Individual → Population → Community → Ecosystem → Global
+
+When studying Black-necked Crane migratory routes via GPS tracking data, scales include:
+
+-   Temporal Scale
+
+    -   Ostensible duration: The total number of months or years with tracking data
+
+    -   Actual duration: The period of time the trackers spent tracking for each migration season
+
+    -   Interval: The time between observations of when the same tracker collects data (typically in the minutes or hours for GPS bird studies)
+
+-   Spatial Scale
+
+    -   Extent: The total area encompassing all routes tracked throughout the Qinghai-Tibetan Plateau and/or Bhutan depending on the study
+
+    -   Resolution: The latitude and longitude coordinates of where the GPS tracker is at a certain time
+
+-   Ecological organization
+
+    -   Routes represent the **metabolism/physiology** of **individuals**, but combining multiple routes can represent **populations**
+
+## Background
+
+### The Importance of Studying Black-necked Cranes
+
+The Black-necked Crane (*Grus nigricollis*) is a rare and endemic species to alpine plateaus (Jiang et al., 2025), and it was last-discovered of the 15 crane species across the world (Namgay and Wangchuk, 2016). (Pu and Guo, 2023) They are flagship species for alpine wetlands and they also act as environmental indicators for these threatened ecosystems (Li, 2019). Therefore, the species are also model organisms for the study of high-altitude migratory birds.
+
+Habitat loss and anthropogenic disturbances resulted in populations dwindling to under 6000 individuals in the 1990s (Meine and Archibald, 1996). Due to their ecological importance as well as their cultural importance as divine symbols in Buddhism (Oko, 2022), conservation efforts began in the 1990s and 1980s in Bhutan and Tibet to restore population levels (Li, 2019).
+
+### Conservation Efforts in China and Bhutan
+
+Throughout China, the establishment of the *Wildlife Protection Law of the People's Republic of China* in 1989 made the killing of cranes illegal, with prison sentences attached (Li, 2019). In Tibet, the illegal hunting of cranes and egg collection resulted in large fines being issued (Li, 2019). Regional agencies such as the Environmental Protection Bureau in China implemented protected areas in known breeding and wintering locations to help with habitat preservation (Li, 2019). The Royal Government of Bhutan designated Phobjikha valley as a protected area in 1999 with a management agency due to its importance as a wintering ground for the cranes (*Black-Necked Crane* *ཁྲུང་ཁྲུང་དཀརམོ །...*).
+
+In 2012, the establishment of The Black-necked Crane International Conservation Network allowed for collaborations aross several organizations and governments crossing international borders with stakeholders in Asia and beyond (*A New Milestone for the Black-Necked Crane...*, 2025). Its purpose was to allow for coordination in conservation research as well as facilitated information exchange (Final Proceedings_BNC International Network Meeting - accessed at <https://kraniche.de/en/>; Note to Dr. Supp: The document immediately downloads without having webpage access, so I have attached it as a part of the assignment as well as within the working directory folder)
+
+The conservation efforts were largely successful in increasing population numbers. In 2020, the International Union for Conservation of Nature changed the species classification from “Vulnerable” to “Near Threatened” (IUCN, 2020) with an increase in abundance in China to over 17,000 individuals by 2022 (Jiang et al., 2025). The increase in numbers can be credited to increased protection measures and glacier melt resulting in a temporary increase in their breeding range (Li, 2019).
+
+### Migration Behavior in the Black-necked Cranes
+
+Animals can use movement as way of adapting to changing environments. For migratory species, changes in the decision to migrate, the site of stopovers, travel distance, and routes can shift from year-to-year depending on habitat quality and other environmental variables (Yanco et al., 2024). Therefore, in addition to using abundance as a measure of conservation success, migratory behavior can also inform what sites should be conserved and whether groups or families are choosing to use conserved sites as breeding/wintering grounds or stopover sites.
+
+::: callout-note
+**Definitions**
+
+Stopovers: The sites where birds pause in their migratory journey between their breeding and wintering grounds to rest and regain energy, allowing individuals to survive long flights.
+
+Family group: Mated pairs and their offspring. Same family group could mean pairs, parent/child, or siblings.
+
+Flock: Non-related birds can form flocks for migrations and wintering periods and groups can shift from year to year.
+
+Tracks: Migration route or pathway
+:::
+
+From the end of March to early November each year, Black-necked Cranes are in their breeding grounds at high-elevation wetlands of ranging from altitudes of 2500 to 5000 m throughout the Qinghai‐Tibetan Plateau in China (Pu and Guo, 2023; Wei et al., 2021). Following the breeding season, the cranes depart for their wintering grounds in the lower-elevation agriculture fields in the southern and eastern areas of the Qinghai‐Tibetan Plateau and the Yunnan‐Guizhou Plateau (Jiang et al., 2025; Wei et al., 2021; Archibald et al., 2020), in addition to a small wintering population in Bhutan (Lhendup and Webb, 2009). Not all individuals are migratory and travel distances for migratory individuals can range from 84 to 1,520 km (Pu and Guo, 2023). With more recent research using GPS tracking, migration routes and stopover sites can be determined (Yanco et al., 2024; Pu and Guo, 2023; Qian et al., 2009).
+
+![](images/crane_solo.jpg){width="\"4"}Figure 2. Black-necked Crane at breeding grounds in Cuonidajian Lake, Sichuan, China. Photo by Dave Curtis in June 2016. Accessed at <https://ebird.org/species/blncra1>
+
+## Data & Methods
+
+All of the analysis uses the following dataset:
+
+Pu, Z., & Guo, Y. (2024). Autumn migration of black-necked cranes on the Qinghai-Tibetan and Yunnan-Guizhou Plateaus \[Dataset\]. Dryad. <https://doi.org/10.5061/dryad.47d7wm3jk>
+
+All of the analysis was run in RStudio with R version 4.5.2
+
+```{r}
+#Loading Black-necked Crane migration datasets
+
+Dryad_crane = read.csv("Data_tables/Dryad_BN_Crane_Migration.csv") #importing dataset from Pu and Guo, 2024
+```
+
+The Pu and Guo (2024) dataset from Dryad is collected from satellite telemetry data and focuses on cranes that winter in the Qinghai-Tibetan and Yunnan-Guizhou Plateaus in China. It is a **tabular dataset** and will be referred to as Dryad.
+
+-   Ostensible duration: 2015-2021
+
+-   Actual duration: Varies depending on the individual.
+
+-   Interval: Data collected **hourly** from the Global System for Mobile Communications (CMCC, China)
+
+-   Extent: Total area in Qinghai-Tibetan and Yunnan-Guizhou encompassing tracker locations
+
+-   Resolution: The location for each record where the tracker collected data (includes lat and long coordinates and a small range of spatial uncertainty within each recording)
+
+Key variables:
+
+-   "Terminal" - The unique crane ID
+
+-   "Lon" - Longitude
+
+-   "Lat" - Latitude
+
+-   "Date" - Day, month, and year of recording
+
+-   "Accuracy" - The score for how the uncertainty of each measurement: A (5 m), B (10 m), C (20 m), D (100 m), E (200 m), and invalid.
+
+    -   Data only contained A, B, C, D grades
+
+```{r}
+#Loading packages
+
+library(tidyverse) #for dplyr and ggplot2 and lubridate
+
+#for mapping top recorded cranes
+library(sf)
+library(rnaturalearth)
+library(rnaturalearthdata)
+
+#for interactive maps
+library(leaflet) 
+```
+
+```{r}
+#checking number of rows/records for each ID for Dryad data
+table(Dryad_crane$Terminal) %>%  
+  sort(decreasing = TRUE)
+```
+
+The Dryad dataset tracks 42 individuals. I condensed the Dryad data to not include sedentary individuals (BCN17, BCN45, BCN27) with 42 individuals remaining for analysis:
+
+```{r}
+#filtering out the Dryad data not include sedentary individuals
+filtered_Dryad_crane <- Dryad_crane %>%
+   filter(!Terminal %in% c("BNC17", "BNC45", "BNC27"))
+
+#individuals used in analysis
+unique(filtered_Dryad_crane$Terminal)
+```
+
+In order to separate out migratory seasons, I modified the date columns in the dataset.
+
+```{r}
+#using lubridate package to recognize the Date column as dates for making additional date columns
+filtered_Dryad_crane$Date <- mdy(filtered_Dryad_crane$Date)
+
+#making a year column
+filtered_Dryad_crane$Year <- year(filtered_Dryad_crane$Date)
+```
+
+::: callout-note
+For best practice, analyzing from when each individual reaches breeding grounds to when they reach wintering grounds would best represent each migratory season. However, due to project time limitations and without enough time to decipher when the migratory period for each flock, I will analyze by year instead.
+:::
+
+Creating data tables for each year from 2015-2021.
+
+```{r}
+#sorting data by ID and Date
+filtered_Dryad_crane <- filtered_Dryad_crane %>%
+  arrange(Terminal, Date)
+
+#new data tables one for each year
+
+Dryad_15_18 <- filtered_Dryad_crane %>%
+  filter(Year %in% c(2015, 2016, 2017, 2018))
+
+Dryad_19_21 <- filtered_Dryad_crane %>%
+  filter(Year %in% c(2019, 2020, 2021))
+```
+
+Creating data tables for the top 4 recorded individuals for all years.
+
+```{r}
+#filtering out top 4 individuals for number of records (before flocks start overlapping)
+Dryad_top <- filtered_Dryad_crane %>%
+  filter(Terminal %in% c("BNC04", "BNC25", "BNC09", "BNC01"))
+
+#filtering out only one individual (BNC04)
+crane_BNC04 <- filtered_Dryad_crane %>%
+  filter(Terminal %in% c("BNC04"))
+```
+
+For data visualizations, I plotted a map of the top 4 individuals with packages 'ggplot,' 'rnaturalearth'/'rnaturalearthdata,' and 'sf' across all years combined to assess the variations among migrating individuals/flocks. I also made interactive maps of individuals for each year with package 'leaflet.' For the only individual with 3 years of tracking data (BNC04) I also made a map of migration route in 2016, 2017, and 2018 for one individual.
+
+## Evidence of Change
+
+```{r}
+#using rnaturalearth / rnaturalearthdata and sf to plot map of migrations throughout China in the Tibet regions
+world <- ne_countries(scale = "medium", returnclass = "sf")
+  
+map <- world[world$name %in% c("China", "Bhutan", "Nepal", "India", "Bangladesh", "Myanmar"), ] #for a base map of China (added others for country label)
+
+country_label <- st_point_on_surface(map) #to add country names
+
+rivers <- ne_download(scale = "medium", type = "rivers_lake_centerlines", category = "physical", returnclass = "sf") #to add rivers
+
+lakes <- ne_download(scale = "medium", type = "lakes", category = "physical", returnclass = "sf") #to add lakes
+
+city <- ne_download(scale = "medium", type = "populated_places", category = "cultural", returnclass = "sf") #to add cities
+
+crane_sf <- st_as_sf(Dryad_top, coords = c("Lon", "Lat"), crs = 4326   #4326 is ESPG code for the standard GPS coordinate system
+) #so that sf will be able to use crane data
+
+#plotting
+ggplot() +
+  geom_sf(data = map, color = "black", fill = "white") + #base map
+  geom_sf(data = rivers, color = "lightblue", fill = "lightblue", linewidth = 0.5, alpha = 0.7) +  #add rivers
+  geom_sf(data = lakes, color = "lightblue", linewidth = 0.7, alpha = 0.5) + #add lakes
+  geom_sf(data = city, size = 0.8, color = "orange", alpha = 0.5) + #add points on cities
+  geom_sf_text(data = city, aes(label = NAME), size = 1.5, alpha = 0.8) + #add city name label
+  geom_sf_text(data = country_label, aes(label = name), size = 4,fontface = "bold") +
+  geom_sf(data = crane_sf, size = 1.5, aes(color = Terminal)) + #add migration points colored by bird ID
+  coord_sf(xlim = c(85, 105), ylim = c(25, 40)) + #zoom in on relevant portion where migration tracks are 
+  labs(x = "Longitude", y = "Latitude", color = "Crane ID") + 
+  theme_classic(base_family = "serif") 
+```
+
+**Figure 3. Map of migratory routes of 5 Black-necked Cranes of different flocks from 2015-2021.** Country borders are defined by black lines and orange dots with labels are cities. Rivers and lakes arein light blue. Migratory routes are colored by Crane ID, showing variation in the routes as well as wintering and breeding routes across individuals. Cranes move South when travelling to wintering grounds and North when travelling to breeding grounds,
+
+```{r}
+#plot for BNC04 only 
+
+crane_BNC04$Year <- factor(crane_BNC04$Year) #setting year as factor variable
+
+BNC04_sf <- st_as_sf(crane_BNC04, coords = c("Lon", "Lat"), crs = 4326   #4326 is ESPG code for the standard GPS coordinate system
+) #so that sf will be able to use crane data
+
+#plotting
+ggplot() +
+  geom_sf(data = map, color = "black", fill = "white") + #base map
+  geom_sf(data = rivers, color = "lightblue", fill = "lightblue", linewidth = 0.5, alpha = 0.7) +  #add rivers
+  geom_sf(data = lakes, color = "lightblue", linewidth = 0.7, alpha = 0.5) + #add lakes
+  geom_sf(data = city, size = 0.8, color = "orange", alpha = 0.5) + #add points on cities
+  geom_sf_text(data = city, aes(label = NAME), size = 1.5, alpha = 0.8) + #add city name label
+  geom_sf_text(data = country_label, aes(label = name), size = 4,fontface = "bold") +
+  geom_sf(data = BNC04_sf, size = 1.5, aes(color = Year)) + #add migration points colored by bird ID
+  coord_sf(xlim = c(85, 105), ylim = c(25, 40)) + #zoom in on relevant portion where migration tracks are 
+  labs(x = "Longitude", y = "Latitude", color = "Year") + 
+  theme_classic(base_family = "serif") 
+```
+
+**Figure 4. Map of migratory routes of one individual Black-necked Crane (BNC04) for three years of tracking.** Country borders are defined by black lines and orange dots with labels are cities. Rivers and lakes are in light blue. Migratory routes are colored by year, showing similar routes taken across years. Cranes move South when travelling to wintering grounds and North when travelling to breeding grounds,
+
+```{r}
+#The lines_df code was troubleshooted and modified by ChatGPT. This is so that each Crane ID has unique colors and lines do not combine between different Terminals (IDs)
+lines_df <- Dryad_15_18 %>%
+  arrange(Terminal, Date) %>%
+  group_by(Terminal) %>%
+  summarise(
+    geometry = st_sfc(
+      st_linestring(
+        cbind(Lon, Lat)
+      )
+    ),
+    .groups = "drop"
+  ) %>%
+  st_as_sf(crs = 4326)
+
+#adding color for each ID
+crane_colors <- colorFactor(palette = rainbow(length(unique(lines_df$Terminal))),
+                            domain = lines_df$Terminal)
+
+#making the interative map
+leaflet(lines_df) %>%
+  addTiles() %>% #adding base map
+  addPolylines(color = ~crane_colors(Terminal), weight = 2,opacity = 0.7,
+               group = ~Terminal, popup = ~Terminal) %>% #adding the lines seperated by group
+  addLayersControl(
+    overlayGroups = unique(lines_df$Terminal),
+    options = layersControlOptions(collapsed = FALSE)) #adds check boxes for each ID
+```
+
+**Figure 5. Interactive map of migratory routes of tracked Black-necked Cranes from 2015-2018.** Base map is an OpenStreetMap with migratory routes colored by crane ID. Each ID can be toggled on or off. Cranes move South when travelling to wintering grounds and North when travelling to breeding grounds.
+
+```{r}
+#The lines_df code was troubleshooted and modified by ChatGPT. This is so that each Crane ID has unique colors and lines do not combine between different Terminals (IDs)
+lines_df2 <- Dryad_19_21 %>%
+  arrange(Terminal, Date) %>%
+  group_by(Terminal) %>%
+  summarise(
+    geometry = st_sfc(
+      st_linestring(
+        cbind(Lon, Lat)
+      )
+    ),
+    .groups = "drop"
+  ) %>%
+  st_as_sf(crs = 4326)
+
+#adding color for each ID
+crane_colors2 <- colorFactor(palette = rainbow(length(unique(lines_df$Terminal))),
+                            domain = lines_df2$Terminal)
+
+#making the interative map
+leaflet(lines_df2) %>%
+  addTiles() %>% #adding base map
+  addPolylines(color = ~crane_colors2(Terminal), weight = 2,opacity = 0.7,
+               group = ~Terminal, popup = ~Terminal) %>% #adding the lines seperated by group
+  addLayersControl(
+    overlayGroups = unique(lines_df2$Terminal),
+    options = layersControlOptions(collapsed = FALSE)) #adds check boxes for each ID
+```
+
+**Figure 6. Interactive map of migratory routes of tracked Black-necked Cranes from 2019-2021.** Base map is an OpenStreetMap with migratory routes colored by crane ID. Each ID can be toggled on or off. Cranes move South when travelling to wintering grounds and North when travelling to breeding grounds.
+
+## Interpretation & Uncertainty
+
+Due to the data having few individuals who were tracked for more than one year despite the ostensible duration being from 2015 to 2021, it results in more limitations to result interpretations. Uncertainty can include inter- (between individuals) and intra-individual (within individual) differences. There is variation among individuals in both the breeding or wintering ground as well as migratory path (Fig. 3). Individuals who had spatially nearby breeding grounds might have different migratory routes and arrive at different wintering grounds (such as BNC09 & BNC25) while some individuals have such different individual niches that they never encounter each other (BNC01 & BNC09) (Fig. 3). Comparatively, intra-individual differences could be more stable such as with the similar routes that BNC04 took across three years, though there might have been slight variations in stopover sites in 2018 compared to the previous two years (Fig. 4) However, data from only one individual is a sampling limitation resulting in unreliable analysis and additional data with more individuals and more years of tracks would help inform the initial findings.
+
+The map of tracks from 2015-2018 had a less individuals tracked as compared to the map from 2019-2021 due to limitations of the dataset (Fig. 5; Fig. 6). Due to the differences in the individuals themselves introducing inter-individual variation and the different numbers of individuals, it introduces uncertainties when trying to interpret the data. Through a visual assessment, there are a higher proportion of individuals who travel a further distance and a greater variety of migration routes in the later years as compared to the earlier years (Fig. 5; Fig. 6). However, the addition of more individuals being tracked or longer-term tracking of some individuals would be necessary to understand if migration routes are changing over time. An additional measure of uncertainty includes the confidence interval of each recording. While the analysis did not take into account the accuracy score, it is important to understand that the hourly latitude and longitude readings are not exact and there is always a level of uncertainty involved that can depend on where the crane is, the status and battery life of the GPS tracker, or any number of measures.
+
+When assessing the success of conservation efforts on Black-necked cranes, accounting for uncertainty is important due to the variations that are within animal behavior. There will always exist a level of uncertainty, so it is important to report it and whether the results still are ecologically significant in order to provide the basis for additional species and habitat protection measures. The conservation efforts throughout the Qinghai‐Tibetan Plateau and the Yunnan‐Guizhou Plateau likely play a part in the ability of the cranes to continue their long migratory distances with different options for both breeding and wintering grounds. The variation in the migratory path, stopover points, and both long-term grounds, are signs of success for past and continued conservation efforts, but further analysis is required to gauge how successful the protection of specific sites or the implementation of specific laws are.
+
+## Real World Connections
+
+Connect your findings to current ecological issues. Whether your example represents modern ecology or a dynamic from deep in the past, why should someone reading your report care about it? What can we learn from your dynamic that affects real-world decisions? For example, you might connect to things like climate change, conservation, land-use or urban planning, policy, human behavior, technological developments, etc. ● Explain why your dynamic matters and what the implications might be. Use citations as appropriate.
+
+Throughout the range of the Black-necked cranes from the Tibetan plateau to Bhutan, conservation efforts throughout the decades from the 1980s with some continuing into the current day have been successful in increasing population numbers (Li, 2019). The effect of conservation and policies protecting the cranes' critical habitats will have to be monitered in order to ensure that it will remain successful with the changing climate and to inform the most effective measures for any future conservation efforts. In addition to looking at abundance, the migration routes of Black-necked Cranes should also be tracked, especially over long periods of time due to the adaptation of movement behavior as a way to shift individual niches when responding to environmental factors (Yanco et al., 2024). Since glacial melt throughout the alpine plateaus is only temporarily beneficial to support the breeding populations of Black-necked cranes, the populations might face additional stressors with the warming climate (Li, 2019). It is important to study migratory behavior in species that have consistant migrations throughout the year since individuals will likely start shifting their behavior such as changing migration routes when faced with non-ideal habitats before the abundance begins declining.
+
+With limited analysis, the existing habitats are able to support a range of migratory routes and both breeding and wintering sites scattered throughout the plateau. The analysis of GPS migration studies such as these are able to pinpoint prevously unknown and unprotected sites that sustain multiple flocks of the cranes every year (Qian et al., 2009). Studying where the cranes are choosing to stopover during their migration in addition to studying lesser-known breeding and wintering sites can drive additional conservation efforts, ensuring the stability of Black-necked Cranes into the future. In addition, the protection of these habitats to support a flagship species not only support the cranes, but also the many other organisms that play a role in the Himalayan alpine ecosystems.
+
+## References
+
+::: hanging-indent
+*A new milestone for the Black-necked Crane Conservation Network in China - International Crane Foundation*. (2025, February 24). International Crane Foundation. https://savingcranes.org/news/resources/new-milestone-black-necked-crane-conservation-network-china/
+
+Archibald, G. W., Meine, C. D., & Kirwan, G. M. (2020). Black-necked crane (*Grus nigricollis*), version 1.0. In J. Hoyo, A. Elliott, J. Sargatal, D. A. Christie, & E. Juana (Eds.), Birds of the world (pp. 1198–1225). Cornell Lab of Ornithology.
+
+*Black-necked Crane ཁྲུང་ཁྲུང་དཀརམོ ། Grus nigricollis Schedule I (FNCA, 1995) ©Thinley Wangchuk.* (n.d.). https://www.rspnbhutan.org/wp-content/uploads/2023/10/BNC-Brochure_Digital_Original.pdf?\_gl=1
+
+Galtbalt, B., Batbayar, N., Sukhbaatar, T., Vorneweg, B., Heine, G., Müller, U., Wikelski, M., & Klaassen, M. (2022). Differences in on-ground and aloft conditions explain seasonally different migration paths in Demoiselle crane. *Movement Ecology*, *10*(1). https://doi.org/10.1186/s40462-022-00302-z
+
+Jiang, A., Jin, T., Zhang, D., Li, Q., Zhu, B., Peng, Q., & Lin, J. (2025). Forty Years of Dynamics: Population Trends and Habitat Changes of the Black-Necked Crane (Grus nigricollis) in China. *Global Ecology and Conservation*, *61*, e03651. https://doi.org/10.1016/j.gecco.2025.e03651
+
+Lhendup, P. H. U. R. B. A., & Webb, E. L. (2009). Black-necked Cranes *Grus nigricollis* in Bhutan: migration routes, threats and conservation prospects. *Forktail*, *25*(2009), 125-129.
+
+Li, F. (2019). Species review: Black‐necked crane (*Grus nigricollis*): IUCN SSC crane specialist group – Crane conservation strategy. In Mirande C. M. & Harris J. T. (Eds.), Crane conservation strategy (pp. 301–312). International Crane Foundation.
+
+Meine, C., & Archibald, G. (Eds.). (1996). *The cranes: status survey and conservation action plan*. IUcN.
+
+Namgay, R., & Wangchuk, S. (2016). Habitat preferences and conservation threats to Black-necked Cranes wintering in Bhutan. *SpringerPlus*, *5*(1), 228.
+
+Oko, D. (2022, January 25). *Saving the Sacred Black-Necked Cranes of Bhutan*. Audubon. https://www.audubon.org/magazine/saving-sacred-black-necked-cranes-bhutan
+
+Pu, Z., & Guo, Y. (2023). Autumn migration of black‐necked crane (*Grus nigricollis*) on the Qinghai‐Tibetan and Yunnan‐Guizhou plateaus. *Ecology and Evolution*, *13*(9), e10492. https://doi.org/10.1002/ece3.10492
+
+Qian, F., Wu, H., Gao, L., Zhang, H., Li, F., Zhong, X., Yang, X., & Zheng, G. (2009). Migration routes and stopover sites of Black-necked Cranes determined by satellite tracking. *Journal of Field Ornithology*, *80*(1), 19–26. https://doi.org/10.1111/j.1557-9263.2009.00201.x
+
+Wei, Q., Shao, Y., Xie, C., Cui, B., Tian, B., Brisco, B., Li, K., & Tang, W. (2021). Number and nest-site selection of breeding black-necked cranes over the past 40 years in the Longbao Wetland Nature Reserve, Qinghai, China. *Big Earth Data*, *5*(2), 217–236. https://doi.org/10.1080/20964471.2021.1909822
+
+Yanco, S. W., Oliver, R. Y., Iannarilli, F., Carlson, B. S., Heine, G., Mueller, U., Richter, N., Bernd Vorneweg, Yuriy Andryushchenko, Nyambayar Batbayar, Mindaugas Dagys, Desholm, M., Batbayar Galtbalt, Gavrilov, A. E., Goroshko, O. A., Ilyashenko, E. I., Ilyashenko, V. Y., Johan Månsson, Mudrik, E. A., & Tseveenmyadag Natsagdorj. (2024). Migratory birds modulate niche tradeoffs in rhythm with seasons and life history. *Proceedings of the National Academy of Sciences*, *121*(41). https://doi.org/10.1073/pnas.2316827121
+:::
+
+## AI Use Disclosure
+
+I used ChatGPT for help troubleshooting the lines_df2 code when running the leaflet plots and for the generation of part of the css file "BQ_crane.css." I only used generative AI for those specific purposes when coding, and I did not use AI for any other purpose including the analysis workflow, and any of the writing, paper search and reading, or interpretations.

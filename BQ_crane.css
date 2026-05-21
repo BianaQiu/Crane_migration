@@ -1,0 +1,98 @@
+/* ------ Palette ------ */
+:root {
+  --tan:             #F8F3E1;
+  --light-green:     #DCF0C3;
+  --green:           #546B41;
+  --brown:           #A98B76;
+  --dark-red:        #9B0F06;
+  --black:           #1B0C0C;
+
+}
+
+/* ------ Background and Text Color ------ */
+body {
+  background-color: var(--tan);
+  color:  var(--black);
+  font-family: Geneva, sans-serif;
+}
+
+/* ------ Code Chunk ------ */
+div.cell {
+  margin-top: .5em;
+}
+
+/* ------ Headings ------ */
+h1 {
+  color: var(--black);
+  border-bottom: 3px solid var(--dark-red);
+  padding-bottom: 0.2em;
+  margin-top: 1.2em;
+  font-family: Avante Garde, serif;
+}
+
+h2 {
+  color: var(--black);
+  border-bottom: 1px solid var(--dark-red);
+  font-family: Avante Garde, serif;
+}
+
+h3 {
+  color: var(--black);
+  font-family: Avante Garde, serif;
+}
+
+/* ----- Table of Content ------ */
+#TOC a {
+  color: var(--brown);
+}
+
+/* ----- Note Box ------ */
+
+div.callout-note {
+  background-color: var(--tan);
+  border: 3px dotted var(--green);
+  border-radius: 12px;
+}
+
+.callout .callout-body {
+  margin: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+  line-height: 1.5;
+}
+
+/* ----- Generated Graphs ------ */
+.cell-output-display {
+  border: 2px solid var(--green);
+  padding: 6px;
+  border-radius: 10px;
+}
+
+.cell-output-display .figure,
+.cell-output-display figure {
+  margin-bottom: 0;
+}
+
+.cell-output-display img,
+.cell-output-display svg {
+  display: block;
+  margin-bottom: 0;
+}
+
+/* ----- Hanging Indent ------ */
+.hanging-indent {
+  padding-left: 2em;
+  text-indent: -2em;
+}
+
+/* ----- Visual Footer ------ */
+body::after {
+  content: "© 2026 Qiu Dynamic Ecology Final Project";
+  display: block;
+  text-align: center;
+  padding: 25px;
+  margin-top: 30px;
+  background-color: var(--dark-red);
+  color: var(--tan);
+  font-size: 13px;
+}
